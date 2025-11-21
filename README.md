@@ -1,11 +1,7 @@
 # Data_End_Proj
 
-In this project, I contributed to the Data Integration phase, including:
+This project includes a comprehensive Data Integration workflow designed to clean, transform, and unify multi-source data for further analytics. My contribution focused on implementing structured processing inside the Jupyter notebook and preparing the integrated dataset for EDA and visualization.
 
-Cleaning and preprocessing raw data
-
-Joining multiple datasets based on common keys
-
-Applying transformations to create new calculated fields
-
-Preparing structured outputs for later analytics tasks (EDA and visualization)
+tools used:
+pandas: For efficient data manipulation and integration operations and for reading CSVs, cleaning, transforming, merging
+numpy: Used for numerical calculations and dataset transformations
