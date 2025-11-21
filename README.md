@@ -5,4 +5,5 @@ This project includes a comprehensive Data Integration workflow designed to clea
 tools used:
 
 pandas: For efficient data manipulation and integration operations and for reading CSVs, cleaning, transforming, merging
+
 numpy: Used for numerical calculations and dataset transformations
