@@ -51,9 +51,9 @@ http://127.0.0.1:8050
 - For ngrok errors, reconfigure your token.
 
 9. Team Responsibilities
-├── data_loading_and_cleaning.ipynb          ← Person 1 (hefny)
-├── data_integration.ipynb                   ← Person 2 (Mado & Nour)
-├── exploratory_data_analysis.ipynb          ← Person 3 (Joe)
-├── dashboard_visualizations.ipynb           ← Person 4 (Ahmed)
+├── data_loading_and_cleaning                ← Person 1 (hefny)
+├── data_integration                         ← Person 2 (Mado & Nour)
+├── exploratory_data_analysis                ← Person 3 (Joe)
+├── dashboard_visualizations                 ← Person 4 (Ahmed)
 ├── final_report.README                      ← Person 5 (Joe)
 
