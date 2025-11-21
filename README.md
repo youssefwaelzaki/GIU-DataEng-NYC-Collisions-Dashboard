@@ -12,7 +12,7 @@ matplotlib / seaborn – charts and visualizations
 
 plotly.express – interactive graphs
 
-What This Notebook Does
+What This Snippet Does
 
 Loads the crashes dataset
 
