@@ -1,6 +1,6 @@
 # Data_End_Proj
 
-This project includes a comprehensive Data Integration workflow designed to clean, transform, and unify multi-source data for further analytics. My contribution focused on implementing structured processing inside the Jupyter notebook and preparing the integrated dataset for EDA and visualization.
+This Repository includes a comprehensive Data Integration workflow designed to clean, transform, and unify multi-source data for further analytics. My contribution focused on implementing structured processing inside the Jupyter notebook and preparing the integrated dataset for EDA and visualization.
 
 tools used:
 
