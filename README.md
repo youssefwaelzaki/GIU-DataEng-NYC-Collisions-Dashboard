@@ -1,59 +1,49 @@
-Data Engineering Project – README
-NYC Motor Vehicle Collisions Analysis & Dashboard
+# CrashScope NYC
 
-1. Project Overview
-This project analyzes the NYC Motor Vehicle Collisions dataset from NYC Open Data. 
-The goal is to clean, preprocess, integrate, analyze, and visualize the data through a Dash dashboard.
+**Clean, merge and explore New York City's motor vehicle collision data.**
 
-2. Project Structure
-/Data Eng Project/
-├── DE_Project_Milestone1.ipynb
-├── dashboard_app.py
-├── Motor_Vehicle_Collisions_-_Crashes_20251106.csv
-├── Motor_Vehicle_Collisions_-_Person_20251106.csv
-├── Cleaned_Crashes.csv
-├── Merged_Crashes_Persons.csv
-├── Cleaned_Merged_Crashes_Persons.csv
-└── README.txt
+CrashScope NYC takes the raw NYC Open Data *Motor Vehicle Collisions* datasets (crashes and persons), cleans and integrates them, and turns them into an interactive Plotly Dash dashboard.
 
-3. Environment Setup (Anaconda Recommended)
-conda create -n data_eng_proj python=3.10
-conda activate data_eng_proj
+## What it does
+
+- Loads and explores the crashes and persons datasets
+- Cleans missing values, handles outliers and standardizes formats
+- Merges crashes with the people involved, then cleans the merged data
+- Exports analysis-ready CSVs
+- Explores the data with Plotly charts in a Dash dashboard
+
+## Notebooks
+
+| Notebook | Purpose |
+|---|---|
+| `DE_Project_Milestone_1_Final.ipynb` | Full pipeline: load, clean, merge, export |
+| `DE_Project_Milestone1_(Data_Cleaning).ipynb` | Data cleaning |
+| `data_integration.ipynb`, `Data_Integ.ipynb` | Merging crashes with persons |
+| `exploratory_data_analysis.ipynb` | Exploratory analysis |
+| `dashboard_visualizations.ipynb` | Dash dashboard |
+
+## Setup
+
+```bash
+conda create -n crashscope python=3.10
+conda activate crashscope
 pip install pandas numpy matplotlib seaborn plotly dash dash-bootstrap-components pyngrok ipykernel
-python -m ipykernel install --user --name=data_eng_proj --display-name "Python (data_eng_proj)"
+python -m ipykernel install --user --name=crashscope --display-name "Python (crashscope)"
+```
 
-4. Running the Notebook
-Run DE_Project_Milestone1.ipynb sequentially to:
-- Load datasets
-- Explore data
-- Clean missing values
-- Handle outliers
-- Standardize formats
-- Merge datasets
-- Run post-integration cleaning
-- Export cleaned datasets
+Download the *Motor Vehicle Collisions - Crashes* and *Motor Vehicle Collisions - Person* CSVs from NYC Open Data into the project folder.
 
-5. Generated Outputs
-Cleaned_Crashes.csv
-Merged_Crashes_Persons.csv
-Cleaned_Merged_Crashes_Persons.csv
+## Running
 
-6. Running the Dashboard
-cd "C:\Users\youss\Desktop\Youssef\Data Eng\Project"
-conda activate data_eng_proj
-python dashboard_app.py
-Open browser at:
-http://127.0.0.1:8050
+1. Run `DE_Project_Milestone_1_Final.ipynb` top to bottom. It produces `Cleaned_Crashes.csv`, `Merged_Crashes_Persons.csv` and `Cleaned_Merged_Crashes_Persons.csv`.
+2. Run `dashboard_visualizations.ipynb` and open the dashboard at http://127.0.0.1:8050.
 
-8. Troubleshooting
-- If Colab crashes, use Anaconda locally.
-- If dashboard options are empty, ensure cleaned merged CSV is used.
-- For ngrok errors, reconfigure your token.
+## Troubleshooting
 
-9. Team Responsibilities
-├── data_loading_and_cleaning                ← Person 1 (hefny)
-├── data_integration                         ← Person 2 (Mado & Nour)
-├── exploratory_data_analysis                ← Person 3 (Joe)
-├── dashboard_visualizations                 ← Person 4 (Ahmed)
-├── final_report.README                      ← Person 5 (Joe)
+- If Colab runs out of memory, run the notebooks locally with Anaconda.
+- If dashboard options are empty, make sure it reads the cleaned merged CSV.
+- For ngrok errors, set your ngrok token again.
 
+## Team
+
+Built by Youssef (Joe), Hefny, Mado, Nour and Ahmed.
